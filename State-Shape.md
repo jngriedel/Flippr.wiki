@@ -1,14 +1,16 @@
 ```
 store = {
     session: {},
-    images: {normalizedImages:
-            {imageUrl, 
-             content,
-                   userId
-               },
+    images: {
+               normalizedImages:
+              {imageUrl, 
+                content,
+                userId
+              }  ,
           
-          },
-    comments: { normalizedComments:
+             },
+    comments: { 
+               normalizedComments:
                {
                 body,
                 userId,
